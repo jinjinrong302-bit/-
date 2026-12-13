@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 当前正在使用的授权方式：iOS 浅灰底卡片 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#E5E5EA" />
+    <corners android:radius="24dp" />
+</shape>

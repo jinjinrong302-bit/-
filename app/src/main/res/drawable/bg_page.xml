@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 页面背景：夜空渐变 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="270"
+        android:centerColor="#121C45"
+        android:endColor="#0B1230"
+        android:startColor="#1D2A66" />
+</shape>

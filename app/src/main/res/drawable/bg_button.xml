@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 注册按钮：月光金到七夕粉，按下时变暗 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape>
+            <gradient android:angle="0" android:endColor="#D9798B" android:startColor="#D4AD5C" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <gradient android:angle="0" android:endColor="#FF8FA3" android:startColor="#F5C96B" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+</selector>

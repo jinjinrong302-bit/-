@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- iOS 风格主按钮：近黑色，上浅下深的细微渐变 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape>
+            <gradient android:angle="270" android:startColor="#1C1C1E" android:endColor="#2C2C2E" />
+            <corners android:radius="29dp" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <gradient android:angle="270" android:startColor="#000000" android:endColor="#2A2A2D" />
+            <corners android:radius="29dp" />
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 海鸥图标 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="74dp"
+    android:height="40dp"
+    android:viewportWidth="74"
+    android:viewportHeight="40">
+    <path
+        android:fillColor="#EEF1FF"
+        android:pathData="M2,20 C14,8 26,8 37,22 C48,8 60,8 72,20 C60,15 48,17 37,30 C26,17 14,15 2,20Z" />
+</vector>

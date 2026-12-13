@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用图标前景：月亮 + 海鸥 + 月光倒影 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 月亮 -->
+    <path android:fillColor="#F5C96B" android:pathData="M68,38m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <!-- 海鸥 -->
+    <group android:scaleX="0.72" android:scaleY="0.72" android:translateX="27.4" android:translateY="44">
+        <path
+            android:fillColor="#EEF1FF"
+            android:pathData="M2,20 C14,8 26,8 37,22 C48,8 60,8 72,20 C60,15 48,17 37,30 C26,17 14,15 2,20Z" />
+    </group>
+    <!-- 月光倒影 -->
+    <path android:strokeColor="#99F5C96B" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M42,74h24" />
+    <path android:strokeColor="#66FF8FA3" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M47,79h14" />
+</vector>
